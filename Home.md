@@ -6,7 +6,7 @@ has
 gay
 
 favorite peice of code is 
-```
+``` java
  if(isGay) {
   console.log("trey=gay");
 }
