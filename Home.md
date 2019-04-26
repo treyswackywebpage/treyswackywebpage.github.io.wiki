@@ -5,3 +5,9 @@ has
 # big
 gay
 
+favorite peice of code is 
+```
+ if(isGay) {
+  console.log("trey=gay");
+}
+```
